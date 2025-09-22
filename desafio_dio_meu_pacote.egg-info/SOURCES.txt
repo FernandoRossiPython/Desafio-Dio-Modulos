@@ -1,0 +1,8 @@
+README.md
+setup.py
+desafio_dio_meu_pacote.egg-info/PKG-INFO
+desafio_dio_meu_pacote.egg-info/SOURCES.txt
+desafio_dio_meu_pacote.egg-info/dependency_links.txt
+desafio_dio_meu_pacote.egg-info/top_level.txt
+meu_pacote/__init__.py
+meu_pacote/saudacao.py

@@ -1,0 +1,27 @@
+Metadata-Version: 2.4
+Name: desafio-dio-meu-pacote
+Version: 0.0.1
+Summary: Um pacote de setuptools
+Home-page: https://github.com/fernandorossipython/desafio-dio-meu-pacote
+Author: fernando rossi maiorchini
+Author-email: fernando.cgr.com
+Classifier: Python :: 3
+Requires-Python: >=3.8
+Description-Content-Type: text/markdown
+Dynamic: author
+Dynamic: author-email
+Dynamic: classifier
+Dynamic: description
+Dynamic: description-content-type
+Dynamic: home-page
+Dynamic: requires-python
+Dynamic: summary
+
+# desafio-dio-meu-pacot
+
+Pacote de exemplo para demonstrar empacotamento com setuptools.
+
+Uso:
+```python
+from meu_pacote import dizer_ola
+print(dizer_ola("Fernando Rossi Maiorchini"))
